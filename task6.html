@@ -4,9 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+    .carousel-item {
+    height: 70vh;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+} 
+    </style>
     <title>Taskgit </title>
 </head>
 <body>
+    <section>
+        <div style="margin-top: 3%;" id="carouselExampleDark" class="carousel carousel-dark slide   ">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="https://static.vecteezy.com/system/resources/previews/026/567/922/non_2x/online-corporate-party-meeting-friends-and-colleagues-events-big-text-tiny-people-team-celebration-on-video-chat-video-conference-modern-flat-cartoon-style-illustration-vector.jpg" alt="1">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://www.impact.co.th/templates/impact/cache/b5/party-at-impact-cover-b542dfbf.jpeg" class="d-block w-100" alt="2">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://img.magnific.com/free-photo/3d-music-related-scene_23-2151125037.jpg?semt=ais_hybrid&w=740&q=80" class="d-block w-100" alt="3">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://mgnevents.b-cdn.net/app/uploads/2025/04/enchanted-forest-luxury-theme-5.webp" class="d-block w-100" alt="3">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQtTse0p9LwDQQcAT3ktdxjFXKL3gcSAy2EIZYvv9VwxU1UI8WDc-zfzMW&s=10" class="d-block w-100" alt="3">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <!-- <span class="visually-hidden">Previous</span> -->
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <!-- <span class="visually-hidden">Next</span> -->
+            </button>
+        </div>
+    </section>
    
     
 
